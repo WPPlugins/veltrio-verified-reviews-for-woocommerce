@@ -1,0 +1,28 @@
+/* Cabecero Veltrio — copia literal del conector de Quipu (.wcqc-vah). */
+.vopi-vah { position:relative; background:radial-gradient(ellipse at top right,rgba(124,92,252,0.35) 0%,transparent 50%),radial-gradient(ellipse at bottom left,rgba(79,53,216,0.25) 0%,transparent 50%),linear-gradient(135deg,#0a0a14 0%,#14132a 50%,#1f1640 100%); border-radius:12px; padding:26px 30px 22px; color:#fff; box-shadow:0 8px 24px -8px rgba(15,15,26,0.25); border:1px solid #2a2350; overflow:hidden; margin:20px 0 18px; }
+.vopi-vah:before { content:''; position:absolute; top:-50%; right:-10%; width:400px; height:400px; background:radial-gradient(circle,rgba(167,139,250,0.12) 0%,transparent 60%); pointer-events:none; }
+.vopi-vah .vah-top { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; margin-bottom:20px; position:relative; }
+.vopi-vah .vah-brand { display:flex; align-items:center; gap:16px; }
+.vopi-vah .vah-logo { width:48px; height:48px; object-fit:contain; filter:drop-shadow(0 4px 12px rgba(124,92,252,0.55)); margin:0; }
+.vopi-vah .vah-title-block { line-height:1.3; }
+.vopi-vah h1 { font-size:18px !important; font-weight:700 !important; color:#fff !important; margin:0 !important; padding:0 !important; letter-spacing:-0.2px; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.vopi-vah .vah-version { display:inline-block; font-size:11px; font-weight:600; color:#A78BFA; background:rgba(167,139,250,0.14); border:1px solid rgba(167,139,250,0.20); padding:2px 8px; border-radius:5px; letter-spacing:0.3px; }
+.vopi-vah .vah-subtitle { margin-top:8px; font-size:13px; color:rgba(255,255,255,0.65); font-weight:400; line-height:1.5; max-width:640px; }
+.vopi-vah .vah-bottom { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; position:relative; }
+.vopi-vah .vah-badges { display:flex; gap:8px; flex-wrap:wrap; }
+.vopi-vah .vah-badge { display:inline-flex; align-items:center; gap:8px; padding:6px 13px; border-radius:999px; font-size:12px; font-weight:600; }
+.vopi-vah .vah-badge .dot { width:8px; height:8px; border-radius:50%; position:relative; }
+.vopi-vah .vah-badge.ok { background:rgba(22,199,132,0.12); border:1px solid rgba(22,199,132,0.30); color:#6ee7b7; }
+.vopi-vah .vah-badge.ok .dot { background:#16C784; }
+.vopi-vah .vah-badge.ok .dot:after { content:''; position:absolute; inset:-3px; border-radius:50%; background:#16C784; opacity:0.4; animation:vopi-pulse 2s infinite; }
+@keyframes vopi-pulse { 0%,100% { transform:scale(1); opacity:0.4 } 50% { transform:scale(1.8); opacity:0 } }
+/* Quien pide que no se le muevan las cosas en pantalla, que no se le muevan. */
+@media (prefers-reduced-motion: reduce) { .vopi-vah .vah-badge.ok .dot:after { animation:none; } }
+.vopi-vah .vah-badge.idle { background:rgba(107,114,128,0.12); border:1px solid rgba(107,114,128,0.30); color:#d1d5db; }
+.vopi-vah .vah-badge.idle .dot { background:#6b7280; }
+.vopi-vah .vah-actions { display:flex; gap:8px; }
+.vopi-vah .vah-btn { background:rgba(255,255,255,0.06); color:#e9e9f0; border:1px solid rgba(255,255,255,0.12); padding:8px 16px; border-radius:8px; font-size:12.5px; font-weight:500; text-decoration:none; cursor:pointer; transition:all .18s; }
+.vopi-vah .vah-btn:hover { background:rgba(255,255,255,0.13); border-color:rgba(255,255,255,0.20); color:#fff; }
+.vopi-vah .vah-btn.primary { background:linear-gradient(135deg,#7C5CFC 0%,#4F35D8 100%); border-color:#7C5CFC; color:#fff; box-shadow:0 4px 14px rgba(124,92,252,0.35); }
+.vopi-vah .vah-btn.primary:hover { box-shadow:0 6px 18px rgba(124,92,252,0.5); transform:translateY(-1px); }
+.vopi-vah .vah-btn:focus-visible { outline:2px solid #fff; outline-offset:2px; }
